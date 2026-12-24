@@ -2,6 +2,7 @@
 #include "Engine/World.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "InputCoreTypes.h"
+#include "Kismet/GameplayStatics.h"
 #include "RCCharacter.h"
 #include "RCGameMode.h"
 #include "RCHUD.h"
@@ -9,7 +10,6 @@
 ARCPlayerController::ARCPlayerController()
 {
 	bAutoManageActiveCameraTarget = false;
-	bShouldPerformFullTickWhenPaused = true;
 }
 
 void ARCPlayerController::BeginPlay()
@@ -118,7 +118,8 @@ void ARCPlayerController::SetPaused(bool bOn)
 {
 	bPauseOpen = bOn;
 	if (bOn) ReleaseAll();
-	SetPause(bOn);
+	// Se congela el tiempo en vez de usar SetPause: así este controlador sigue leyendo la entrada.
+	UGameplayStatics::SetGlobalTimeDilation(this, bOn ? .0001f : 1.f);
 }
 
 void ARCPlayerController::Tap(const FVector2D& P)

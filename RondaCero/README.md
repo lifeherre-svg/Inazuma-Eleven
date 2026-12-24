@@ -26,7 +26,16 @@ El nivel aparece vacío en el editor. Es normal: el mapa se construye al pulsar 
 
 ## Crear el APK
 
-1. Instala Android Studio y las versiones de SDK, NDK y JDK que Epic indica para tu versión de Unreal.
+1. Instala Android Studio con el SDK y el NDK de tu versión de Unreal ([requisitos de Epic](https://dev.epicgames.com/documentation/en-us/unreal-engine/android-development-requirements-for-unreal-engine)):
+
+   | Unreal | SDK recomendado | NDK |
+   |---|---|---|
+   | 5.4 | 33 | r25b |
+   | 5.5 | 34 | r25b |
+   | 5.6 | 34 | r27c |
+   | 5.7 | 35 | r27c |
+
+   El proyecto apunta a Android 14, así que instala también el SDK 34.
 2. En el editor, abre *Project Settings > Platforms > Android* y pulsa **Configure Now** si aparece.
 3. Elige *Platforms > Android > Package Project*.
 4. Con el móvil conectado y la depuración USB activa, ejecuta el archivo `Install_...bat` que se genera.
