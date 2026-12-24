@@ -63,7 +63,7 @@ private:
 	struct FGun { ERCWeapon Type = ERCWeapon::Pistol; int32 Ammo = 0, Reserve = 0; };
 
 	UStaticMeshComponent* Part(const TCHAR* Name, USceneComponent* Parent);
-	void Dress(UStaticMeshComponent* C, class UStaticMesh* Mesh, const FVector& Location, const FVector& Size, const FLinearColor& Color);
+	void Dress(UStaticMeshComponent* C, class UStaticMesh* Shape, const FVector& Location, const FVector& Size, const FLinearColor& Color);
 	void Fire();
 	void Die(ARCCharacter* Killer, bool bHead);
 	void RefreshWeaponModel();

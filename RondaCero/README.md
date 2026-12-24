@@ -17,25 +17,16 @@ No hay archivos `.uasset`: mapa, personajes, armas e interfaz se generan desde C
 
 ## Abrirlo en Windows
 
-1. Instala **Unreal Engine 5.4 o posterior** desde Epic Games Launcher. En las opciones de instalación, marca **Android**.
-2. Instala **Visual Studio 2022** con «Desarrollo de juegos con C++».
-3. Haz doble clic en `RondaCero.uproject`. Si tu versión no es la 5.4, haz clic derecho y elige *Switch Unreal Engine version*.
+1. Instala **Unreal Engine 5.9** desde Epic Games Launcher. En *Opciones* de esa versión, marca **Android**.
+2. Instala **Visual Studio 2026** (18.0 o posterior) o **2022** (17.14 o posterior) con «Desarrollo de juegos con C++». El compilador MSVC 14.51 no es compatible: con Visual Studio 2026 18.10 o posterior, añade el componente `v14.50 LTSC`.
+3. Haz doble clic en `RondaCero.uproject`.
 4. Acepta compilar los módulos y pulsa **Play**.
 
 El nivel aparece vacío en el editor. Es normal: el mapa se construye al pulsar Play.
 
 ## Crear el APK
 
-1. Instala Android Studio con el SDK y el NDK de tu versión de Unreal ([requisitos de Epic](https://dev.epicgames.com/documentation/en-us/unreal-engine/android-development-requirements-for-unreal-engine)):
-
-   | Unreal | SDK recomendado | NDK |
-   |---|---|---|
-   | 5.4 | 33 | r25b |
-   | 5.5 | 34 | r25b |
-   | 5.6 | 34 | r27c |
-   | 5.7 | 35 | r27c |
-
-   El proyecto apunta a Android 14, así que instala también el SDK 34.
+1. Instala Android Studio Koala 2024.1.2 con **SDK 35**, **NDK r27c** y Build-Tools 35.0.1, además de OpenJDK 21. Son los [requisitos de Epic](https://dev.epicgames.com/documentation/en-us/unreal-engine/android-development-requirements-for-unreal-engine) para la 5.8; esa página aún no detalla la 5.9.
 2. En el editor, abre *Project Settings > Platforms > Android* y pulsa **Configure Now** si aparece.
 3. Elige *Platforms > Android > Package Project*.
 4. Con el móvil conectado y la depuración USB activa, ejecuta el archivo `Install_...bat` que se genera.

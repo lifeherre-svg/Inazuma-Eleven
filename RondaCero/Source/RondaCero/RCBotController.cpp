@@ -199,12 +199,12 @@ FVector ARCBotController::ChooseGoal(ARCCharacter* C, ARCGameMode* GM)
 	}
 
 	// Defensa: un puesto por ronda (A, B, comodín y medio); los libres acuden a los avisos.
-	const int32 Role = Slot % RCData::TeamSize;
-	if (Role >= 2 && Now - GM->AlertTime[C->Team] < 5.f) return A->RandomPointNear(GM->AlertAt[C->Team], 600.f);
+	const int32 Duty = Slot % RCData::TeamSize;
+	if (Duty >= 2 && Now - GM->AlertTime[C->Team] < 5.f) return A->RandomPointNear(GM->AlertAt[C->Team], 600.f);
 	if (!bHasPost)
 	{
 		bHasPost = true;
-		Post = Role == 0 ? A->SiteCenter(0) : Role == 1 ? A->SiteCenter(1) : Role == 2 ? A->SiteCenter(FMath::RandRange(0, 1)) : FVector(4000, 1700, 0);
+		Post = Duty == 0 ? A->SiteCenter(0) : Duty == 1 ? A->SiteCenter(1) : Duty == 2 ? A->SiteCenter(FMath::RandRange(0, 1)) : FVector(4000, 1700, 0);
 	}
 	return A->RandomPointNear(Post, FVector::Dist2D(Me, Post) < 700.f ? 550.f : 350.f);
 }

@@ -73,9 +73,9 @@ UStaticMeshComponent* ARCCharacter::Part(const TCHAR* Name, USceneComponent* Par
 	return C;
 }
 
-void ARCCharacter::Dress(UStaticMeshComponent* C, UStaticMesh* Mesh, const FVector& Location, const FVector& Size, const FLinearColor& Color)
+void ARCCharacter::Dress(UStaticMeshComponent* C, UStaticMesh* Shape, const FVector& Location, const FVector& Size, const FLinearColor& Color)
 {
-	C->SetStaticMesh(Mesh);
+	C->SetStaticMesh(Shape);
 	C->SetMaterial(0, ARCGameMode::Get(this)->Tint(Color));
 	C->SetRelativeLocation(Location);
 	C->SetRelativeScale3D(Size / 100.f);
