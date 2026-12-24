@@ -1,0 +1,10 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "Shooter",
+	"Description": "Ronda Cero: shooter tactico para Android",
+	"Modules": [
+		{ "Name": "RondaCero", "Type": "Runtime", "LoadingPhase": "Default" }
+	],
+	"TargetPlatforms": [ "Android", "Windows" ]
+}
