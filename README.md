@@ -17,7 +17,9 @@ Al terminar, el vídeo se descarga desde la sección *Artifacts* de esa ejecuci�
 
 1. Crea el canal en YouTube con tu cuenta de Google.
 2. En [Google Cloud](https://console.cloud.google.com), crea un proyecto y activa **YouTube Data API v3**.
-3. En **Google Auth Platform**, configura la aplicación como *External* y pulsa **Publish app**.
+3. En **Google Auth Platform**, configura la aplicación como *External*. En **Branding**, rellena la página
+   principal (este repositorio), la política de privacidad (el enlace a `PRIVACIDAD.md`) y el dominio
+   autorizado `github.com`. No subas logotipo. Después, en **Audience**, pulsa **Publish app**.
    Si la dejas en *Testing*, el permiso caduca a los 7 días.
 4. En **Clients**, crea un cliente de tipo *Web application* con esta dirección en
    *Authorized redirect URIs*: `https://developers.google.com/oauthplayground`
