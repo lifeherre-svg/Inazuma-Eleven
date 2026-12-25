@@ -1,0 +1,8 @@
+google-api-python-client==2.204.1
+google-auth==2.63.7
+numpy==2.5.5
+pillow==13.0.0
+PyYAML==6.0.5
+resvg_py==0.6.0
+# La serie 2.x quitó el conversor de texto a fonemas que necesitan estas voces.
+sherpa-onnx==1.13.8

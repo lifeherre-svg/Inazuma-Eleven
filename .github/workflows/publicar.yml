@@ -1,0 +1,109 @@
+name: Publicar Short
+
+on:
+  schedule:
+    # Lunes, miércoles y viernes a las 17:07 UTC (18:07 en España en invierno, 11:07 en México).
+    - cron: "7 17 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        type: choice
+        options: ["Solo crear el vídeo (no se publica)", "Publicar el siguiente ahora"]
+      guion:
+        description: "Id del guion, solo para crear (vacío = el siguiente)"
+        required: false
+
+# Nunca dos a la vez: evita subir el mismo vídeo por duplicado.
+concurrency:
+  group: publicar
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SOLO_CREAR: ${{ github.event_name == 'workflow_dispatch' && startsWith(inputs.accion, 'Solo') }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - name: Comprobar si toca publicar
+        id: previo
+        env:
+          PROGRAMADO: ${{ github.event_name == 'schedule' }}
+          ACTIVO: ${{ vars.CANAL_ACTIVO }}
+        run: |
+          if [ "$PROGRAMADO" = true ] && [ "$ACTIVO" != si ]; then
+            echo "::notice::La publicación automática está apagada. Se enciende con la variable CANAL_ACTIVO = si."
+          elif [ "$SOLO_CREAR" = true ] || { [ -n "$YT_CLIENT_ID" ] && [ -n "$YT_CLIENT_SECRET" ] && [ -n "$YT_REFRESH_TOKEN" ]; }; then
+            echo "seguir=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::YouTube aún no está conectado, así que no se publica nada. Sigue los pasos del README."
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.previo.outputs.seguir
+      - uses: actions/setup-python@v7
+        if: steps.previo.outputs.seguir
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/cache@v6
+        if: steps.previo.outputs.seguir
+        with:
+          path: modelos
+          key: voz-${{ hashFiles('canal/audio.py') }}
+      - name: Instalar
+        if: steps.previo.outputs.seguir
+        run: |
+          pip install -r requirements.txt
+          command -v ffmpeg || { sudo apt-get update && sudo apt-get install -y ffmpeg; }
+
+      - name: Crear el vídeo sin publicarlo
+        if: steps.previo.outputs.seguir && env.SOLO_CREAR == 'true'
+        env:
+          GUION: ${{ inputs.guion }}
+        run: python -m canal generar ${GUION:+"$GUION"}
+
+      - name: Crear y publicar
+        if: steps.previo.outputs.seguir && env.SOLO_CREAR != 'true'
+        run: python -m canal publicar
+
+      - name: Guardar el registro de publicados
+        # También si algo falló después de subir: si se perdiera, el vídeo se repetiría.
+        if: always() && steps.previo.outputs.seguir && env.SOLO_CREAR != 'true'
+        run: |
+          [ -n "$(git status --porcelain publicados.json)" ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicados.json
+          git commit -m "Registrar Short publicado"
+          for intento in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((intento * 5))
+          done
+          exit 1
+
+      - uses: actions/upload-artifact@v7
+        if: always() && steps.previo.outputs.seguir
+        with:
+          name: video
+          path: salida/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Avisar si quedan pocos guiones
+        if: steps.previo.outputs.seguir && env.SOLO_CREAR != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          quedan=$(python -c "from canal import guiones; print(len(guiones.pendientes()))")
+          if [ "$quedan" -eq 5 ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Quedan 5 guiones por publicar" \
+              --body "Añade más en guiones.yaml para que el canal no se detenga."
+          fi
