@@ -26,7 +26,7 @@
   etiquetas: [venus, espacio, planetas, astronomía]
   fuente: "NASA, datos de Venus: rotación de 243 días terrestres y órbita de 225"
   escenas:
-    - {iconos: [ringed-planet, sun, star], grande: "Día > Año", texto: "Hay un planeta donde un día dura más que un año. Y es nuestro vecino: Venus."}
+    - {iconos: [ringed-planet, sun, star], grande: "Día > Año", texto: "Aquí, un solo día dura más que un año. Y no es ciencia ficción: es Venus, nuestro vecino."}
     - {iconos: [sun, ringed-planet], grande: "225 días", texto: "Venus tarda unos doscientos veinticinco días terrestres en dar una vuelta al Sol. Ese es su año."}
     - {iconos: [snail, ringed-planet], grande: "243 días", texto: "Pero gira tan despacio que necesita doscientos cuarenta y tres días para dar una sola vuelta sobre sí mismo."}
     - {iconos: [counterclockwise-arrows-button, sunrise], grande: "Al revés", texto: "Además, gira al revés que la Tierra. Allí el Sol sale por el oeste y se pone por el este."}
@@ -38,7 +38,7 @@
   etiquetas: [miel, comida, historia, química]
   fuente: "Eurasianet: hallazgo de miel de unos 5.500 años en Georgia"
   escenas:
-    - {iconos: [honey-pot, honeybee, honeybee], grande: "¿No caduca?", texto: "Hay un alimento en tu cocina que, bien cerrado, puede conservarse durante siglos. La miel."}
+    - {iconos: [honey-pot, honeybee, honeybee], grande: "¿No caduca?", texto: "No tires esto de tu cocina. Bien cerrado, puede durar siglos. Es la miel."}
     - {iconos: [amphora, honey-pot], grande: "5.500 años", texto: "En una tumba de Georgia, en el Cáucaso, aparecieron vasijas con restos de miel de unos cinco mil quinientos años."}
     - {iconos: [droplet, cross-mark], grande: "Casi sin agua", texto: "¿El secreto? La miel tiene muy poca agua y muchísimo azúcar. Si una bacteria cae dentro, el azúcar le roba el agua y la deja seca."}
     - {iconos: [honeybee, test-tube], texto: "También es ácida, y las abejas le añaden una enzima que produce agua oxigenada."}
@@ -50,7 +50,7 @@
   etiquetas: [australia, historia, emú, animales]
   fuente: "National Geographic: la «guerra del emú» de 1932"
   escenas:
-    - {iconos: [bird, military-helmet], grande: "1932", texto: "En mil novecientos treinta y dos, el ejército de Australia se enfrentó a unos pájaros. Y perdió."}
+    - {iconos: [bird, military-helmet], grande: "1932", texto: "Un ejército con ametralladoras perdió contra unos pájaros. Fue en Australia, en mil novecientos treinta y dos."}
     - {iconos: [sheaf-of-rice, bird, bird, bird], grande: "20.000 emús", texto: "Unos veinte mil emús habían invadido los campos de trigo, y los agricultores estaban desesperados."}
     - {iconos: [military-helmet, collision], grande: "10.000 balas", texto: "El gobierno envió soldados con dos ametralladoras y diez mil balas. Parecía fácil."}
     - {iconos: [bird, dashing-away, dashing-away], texto: "Pero los emús se dispersaban en grupos pequeños y corrían a toda velocidad. Además, las ametralladoras se atascaban."}
@@ -62,11 +62,11 @@
   etiquetas: [cleopatra, egipto, pirámides, historia]
   fuente: "Cronología: Gran Pirámide, hacia 2560 a. C.; Cleopatra VII, 69-30 a. C.; Apolo 11, 1969"
   escenas:
-    - {iconos: [crown, rocket, camel], texto: "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de la Gran Pirámide."}
+    - {iconos: [crown, rocket, camel], texto: "Cleopatra vivió más cerca del viaje a la Luna que de la Gran Pirámide. Haz la cuenta."}
     - {iconos: [desert, camel], grande: "2560 a. C.", texto: "La Gran Pirámide de Guiza se terminó unos dos mil quinientos sesenta años antes de Cristo."}
     - {iconos: [crown, snake], grande: "69 a. C.", texto: "Cleopatra nació en el año sesenta y nueve antes de Cristo. Es decir, casi dos mil quinientos años después."}
     - {iconos: [rocket, full-moon], grande: "1969", texto: "Y desde Cleopatra hasta el Apolo once pasaron unos dos mil años. ¡Bastante menos!"}
-    - {iconos: [classical-building, magnifying-glass-tilted-left], texto: "Para ella, las pirámides ya eran monumentos antiquísimos. Más antiguos que ella para nosotros."}
+    - {iconos: [classical-building, magnifying-glass-tilted-left], texto: "Para ella, aquellas pirámides ya eran monumentos antiquísimos. Más antiguos que ella para nosotros."}
     - {iconos: [hourglass-done, camel, rocket], texto: "El antiguo Egipto duró tanto que los propios egipcios ya estudiaban su pasado."}
 
 - id: platano
@@ -74,7 +74,7 @@
   etiquetas: [plátano, fresa, botánica, frutas]
   fuente: "Definición botánica de baya: fruto carnoso formado a partir de un solo ovario"
   escenas:
-    - {iconos: [banana, strawberry, cross-mark], grande: "¿Baya?", texto: "Para la botánica, un plátano es una baya. Pero una fresa, no."}
+    - {iconos: [banana, strawberry, cross-mark], grande: "¿Baya?", texto: "Te han engañado con la fruta. Para la botánica, el plátano es una baya. Y la fresa, no."}
     - {iconos: [seedling, magnifying-glass-tilted-left], texto: "Una baya es un fruto carnoso que nace de un solo ovario de la flor y guarda las semillas en su interior."}
     - {iconos: [banana, check-mark-button], grande: "Sí es baya", texto: "El plátano cumple las reglas. Los puntitos negros del centro son restos de semillas que ya no se desarrollan."}
     - {iconos: [tomato, grapes, eggplant], grande: "También", texto: "Las uvas, los tomates y las berenjenas también son bayas."}
@@ -86,7 +86,7 @@
   etiquetas: [tiburones, prehistoria, evolución, océano]
   fuente: "Live Science: «Are sharks really older than trees?»"
   escenas:
-    - {iconos: [shark, evergreen-tree], texto: "Los tiburones llevan en la Tierra más tiempo que los árboles."}
+    - {iconos: [shark, evergreen-tree], texto: "Antes de que existiera un solo árbol, ya había tiburones en el mar."}
     - {iconos: [shark, water-wave], grande: "420 millones", texto: "Las escamas de tiburón más antiguas que casi nadie discute tienen unos cuatrocientos veinte millones de años."}
     - {iconos: [deciduous-tree, seedling], grande: "390 millones", texto: "Los primeros árboles aparecieron más tarde, hace unos trescientos noventa millones de años."}
     - {iconos: [sauropod, t-rex], texto: "Y los dinosaurios ni siquiera estaban cerca. Tardarían más de ciento cincuenta millones de años en llegar."}
@@ -98,7 +98,7 @@
   etiquetas: [tardígrado, espacio, animales, ciencia]
   fuente: "Misión FOTON-M3 de la ESA, 2007: tardígrados expuestos al espacio abierto"
   escenas:
-    - {iconos: [microbe, rocket, star], texto: "Este animal diminuto viajó al espacio sin traje. Y volvió vivo."}
+    - {iconos: [microbe, rocket, star], texto: "Lo mandaron al espacio sin traje, y volvió vivo. ¿Qué animal es?"}
     - {iconos: [microscope, bear], grande: "Oso de agua", texto: "Es el tardígrado, también llamado oso de agua. Tiene ocho patas y suele medir menos de un milímetro."}
     - {iconos: [satellite, star, star], grande: "10 días", texto: "En dos mil siete, varios pasaron diez días en el vacío del espacio. Al volver, muchos revivieron, y algunos hasta pusieron huevos."}
     - {iconos: [sleeping-face, droplet], grande: "Modo pausa", texto: "Su truco es secarse casi por completo, encogerse como una bolita y poner la vida en pausa."}
@@ -110,7 +110,7 @@
   etiquetas: [historia, guerra, zanzíbar, récords]
   fuente: "Guerra anglo-zanzibariana, 27 de agosto de 1896"
   escenas:
-    - {iconos: [stopwatch, collision], grande: "Unos 40 min", texto: "La guerra más corta de la historia duró menos que una clase de matemáticas."}
+    - {iconos: [stopwatch, collision], grande: "Unos 40 min", texto: "Esta guerra empezó a las nueve de la mañana. Antes de las diez, ya había terminado."}
     - {iconos: [desert-island, crown], grande: "1896", texto: "Fue en Zanzíbar, una isla frente a África. Al morir el sultán, su primo ocupó el palacio sin permiso de los británicos."}
     - {iconos: [scroll, nine-oclock], grande: "9:00", texto: "Los británicos le dieron un ultimátum: debía marcharse antes de las nueve de la mañana."}
     - {iconos: [ship, bomb, collision], texto: "No se fue. Y pocos minutos después de las nueve, los barcos de guerra empezaron a bombardear el palacio."}
@@ -122,7 +122,7 @@
   etiquetas: [luna, apolo, nasa, espacio]
   fuente: "NASA, imágenes de la sonda Lunar Reconnaissance Orbiter de los lugares de alunizaje"
   escenas:
-    - {iconos: [footprints, full-moon], texto: "Las huellas que dejaron los astronautas en la Luna siguen ahí, más de medio siglo después."}
+    - {iconos: [footprints, full-moon], texto: "Alguien dejó estas huellas hace más de cincuenta años. Y siguen ahí, en la Luna."}
     - {iconos: [dashing-away, cross-mark], grande: "Sin viento", texto: "En la Tierra, el viento y la lluvia las habrían borrado enseguida. Pero en la Luna no hay ni una cosa ni la otra."}
     - {iconos: [astronaut, footprints], grande: "12 personas", texto: "Solo doce personas han caminado sobre ella, entre mil novecientos sesenta y nueve y mil novecientos setenta y dos."}
     - {iconos: [satellite, camera], texto: "Una sonda de la NASA ha fotografiado desde la órbita los senderos que dejaron al caminar."}
@@ -134,7 +134,7 @@
   etiquetas: [wombat, animales, australia, ciencia]
   fuente: "Yang y colaboradores, revista Soft Matter, 2021; premio Ig Nobel 2019"
   escenas:
-    - {iconos: [pile-of-poo, ice, game-die], grande: "¿Cubos?", texto: "Hay un animal que hace caca en forma de cubo. Y la ciencia tardó años en entender cómo."}
+    - {iconos: [pile-of-poo, ice, game-die], grande: "¿Cubos?", texto: "Este animal hace caca en forma de cubo. Y no, no es broma."}
     - {iconos: [bear, herb], grande: "Wombat", texto: "Es el wombat, un marsupial australiano que parece un osito robusto y vive en madrigueras."}
     - {iconos: [microscope, balloon], texto: "Para investigarlo, unos científicos inflaron con globos los intestinos de wombats que habían muerto atropellados."}
     - {iconos: [game-die, straight-ruler], texto: "Descubrieron que su intestino tiene zonas rígidas y zonas elásticas. Al contraerse a ritmos distintos, van marcando las esquinas."}
@@ -146,7 +146,7 @@
   etiquetas: [historia, misterio, estrasburgo, baile]
   fuente: "The Public Domain Review: «The Dancing Plague of 1518»"
   escenas:
-    - {iconos: [woman-dancing, man-dancing, musical-note], grande: "1518", texto: "En mil quinientos dieciocho, en una ciudad de Europa, la gente empezó a bailar y no podía parar."}
+    - {iconos: [woman-dancing, man-dancing, musical-note], grande: "1518", texto: "Imagina que empiezas a bailar y no puedes parar durante días. Pasó de verdad, en mil quinientos dieciocho."}
     - {iconos: [woman-dancing, castle], grande: "Estrasburgo", texto: "Fue en Estrasburgo. Según las crónicas, una mujer salió a la calle y bailó durante días, sin música."}
     - {iconos: [man-dancing, woman-dancing, man-dancing, woman-dancing], grande: "¿400 personas?", texto: "Pronto se le unieron muchas más. Algunas fuentes hablan de cincuenta personas, y otras, de cuatrocientas."}
     - {iconos: [drum, violin, trumpet], grande: "Mala idea", texto: "Las autoridades creyeron que se curarían bailando más. Así que pusieron escenarios y contrataron músicos. Y empeoró."}
@@ -158,7 +158,7 @@
   etiquetas: [medusa, inmortalidad, océano, biología]
   fuente: "Ciclo vital de Turritopsis dohrnii, la llamada medusa inmortal"
   escenas:
-    - {iconos: [jellyfish, infinity], grande: "¿Inmortal?", texto: "Existe un animal que, cuando las cosas van mal, puede volver a ser joven."}
+    - {iconos: [jellyfish, infinity], grande: "¿Inmortal?", texto: "¿Y si pudieras volver a ser un bebé cada vez que algo va mal? Este animal puede."}
     - {iconos: [jellyfish, bubbles, bubbles], grande: "4 milímetros", texto: "Es una medusa diminuta, más pequeña que una uña, y vive en mares de medio mundo."}
     - {iconos: [adhesive-bandage, jellyfish], texto: "Si está herida, hambrienta o envejece, se deja caer al fondo del mar y se transforma en un pólipo, su fase infantil."}
     - {iconos: [butterfly, bug], texto: "Es como si una mariposa volviera a ser oruga cada vez que tuviera un problema."}
@@ -170,7 +170,7 @@
   etiquetas: [rayos, tormenta, sol, física]
   fuente: "Servicio Meteorológico Nacional de EE. UU.: temperatura del aire al paso de un rayo"
   escenas:
-    - {iconos: [high-voltage, sun], texto: "Un rayo calienta el aire hasta cinco veces más que la superficie del Sol."}
+    - {iconos: [high-voltage, sun], texto: "Esto puede estar cinco veces más caliente que la superficie del Sol. Y cae del cielo."}
     - {iconos: [sun, thermometer], grande: "5.500 °C", texto: "La superficie del Sol está a unos cinco mil quinientos grados."}
     - {iconos: [high-voltage, fire], grande: "28.000 °C", texto: "El aire por el que pasa un rayo puede alcanzar unos veintiocho mil. Eso sí, durante una fracción de segundo."}
     - {iconos: [collision, ear], grande: "¡Bum!", texto: "Ese calor hace que el aire se expanda de golpe, como una explosión. Y eso es justo lo que oyes: el trueno."}
@@ -182,7 +182,7 @@
   etiquetas: [lenguaje, colores, etimología, naranja]
   fuente: "Etimología de «naranja»: del árabe nāranǧ, del persa nārang y del sánscrito nāraṅga"
   escenas:
-    - {iconos: [tangerine, artist-palette], grande: "¿Quién ganó?", texto: "¿Qué fue primero, la naranja o el color naranja? La respuesta es la fruta."}
+    - {iconos: [tangerine, artist-palette], grande: "¿Sin nombre?", texto: "Hubo un tiempo en que el color naranja no tenía nombre propio. Hasta que llegó la fruta."}
     - {iconos: [scroll, tangerine], grande: "Sánscrito", texto: "La palabra viene del sánscrito. Pasó por el persa y el árabe, y llegó al español junto con la fruta."}
     - {iconos: [artist-palette, red-question-mark], texto: "Solo más tarde empezó a usarse también para nombrar el color."}
     - {iconos: [red-circle, yellow-circle], grande: "Rojo-amarillo", texto: "¿Y antes? En inglés antiguo, por ejemplo, decían algo parecido a amarillo rojo."}
@@ -194,8 +194,8 @@
   etiquetas: [historia, boston, desastres, melaza]
   fuente: "History.com: «The Great Molasses Flood of 1919»"
   escenas:
-    - {iconos: [water-wave, honey-pot, cityscape], grande: "1919", texto: "En mil novecientos diecinueve, una ola gigante de melaza arrasó un barrio de Boston."}
-    - {iconos: [oil-drum, warning], grande: "8,7 M litros", texto: "Un depósito enorme, de unos quince metros de alto, reventó de repente al mediodía."}
+    - {iconos: [water-wave, honey-pot, cityscape], grande: "1919", texto: "Una ola gigante arrasó un barrio de Boston en mil novecientos diecinueve. Y no era de agua."}
+    - {iconos: [oil-drum, warning], grande: "8,7 M litros", texto: "Era melaza, un jarabe oscuro y pegajoso. Un depósito de unos quince metros de alto reventó de repente al mediodía."}
     - {iconos: [water-wave, dashing-away], grande: "56 km/h", texto: "La melaza es muy espesa, pero aquella ola avanzó a unos cincuenta y seis kilómetros por hora. Nadie podía correr más que ella."}
     - {iconos: [derelict-house, railway-track], texto: "Derribó edificios y dobló la estructura de una vía de tren elevada."}
     - {iconos: [candle, dove], grande: "21 víctimas", texto: "Murieron veintiuna personas, y unas ciento cincuenta resultaron heridas."}
@@ -206,7 +206,7 @@
   etiquetas: [matemáticas, cartas, probabilidad, curiosidades]
   fuente: "Matemáticas: 52! ≈ 8 × 10^67 ordenaciones posibles de una baraja"
   escenas:
-    - {iconos: [joker, spade-suit, heart-suit], texto: "Baraja bien un mazo de cartas. Es casi seguro que ese orden no ha existido nunca antes."}
+    - {iconos: [joker, spade-suit, heart-suit], texto: "Baraja bien estas cartas. Es casi seguro que acabas de crear algo que nunca había existido."}
     - {iconos: [club-suit, diamond-suit, spade-suit], grande: "52 cartas", texto: "En una baraja de cincuenta y dos cartas, la primera puede ser cualquiera de las cincuenta y dos. La segunda, de cincuenta y una. Y así hasta el final."}
     - {iconos: [exploding-head, input-numbers], grande: "68 cifras", texto: "Si lo multiplicas todo, sale un ocho seguido de sesenta y siete ceros."}
     - {iconos: [globe-showing-europe-africa, atom-symbol], texto: "Es un número mucho mayor que la cantidad de átomos que hay en toda la Tierra."}
@@ -218,7 +218,7 @@
   etiquetas: [ballena azul, animales, océano, récords]
   fuente: "Universidad de Stanford, 2019: primer registro del pulso de una ballena azul"
   escenas:
-    - {iconos: [whale, red-heart], grande: "2 latidos/min", texto: "El corazón más grande del mundo puede latir solo dos veces por minuto."}
+    - {iconos: [whale, red-heart], grande: "2 latidos/min", texto: "Un latido. Espera treinta segundos. Otro latido. Así de lento puede ir el corazón más grande del mundo."}
     - {iconos: [red-heart, balance-scale], grande: "180 kilos", texto: "Es el de la ballena azul. Uno que se conservó en un museo de Canadá pesaba unos ciento ochenta kilos."}
     - {iconos: [stethoscope, whale], grande: "2019", texto: "En dos mil diecinueve, unos científicos consiguieron medir su pulso por primera vez, con un sensor sujeto con ventosas."}
     - {iconos: [down-arrow, whale, bubbles], texto: "Cuando se sumerge para comer, el corazón baja hasta dos latidos por minuto, para ahorrar oxígeno."}
@@ -230,7 +230,7 @@
   etiquetas: [lluvia, petricor, ciencia, olores]
   fuente: "Bear y Thomas, revista Nature, 1964, origen del término «petricor»"
   escenas:
-    - {iconos: [cloud-with-rain, nose], grande: "¿A qué huele?", texto: "Ese olor tan agradable cuando llueve después de muchos días secos tiene nombre."}
+    - {iconos: [cloud-with-rain, nose], grande: "¿A qué huele?", texto: "Conoces este olor, pero seguro que no sabes cómo se llama. Es el de la lluvia después de muchos días secos."}
     - {iconos: [scroll, droplet], grande: "Petricor", texto: "Se llama petricor. Lo bautizaron dos científicos en Australia, en mil novecientos sesenta y cuatro."}
     - {iconos: [rock, drop-of-blood], texto: "Une dos palabras griegas: piedra, e icor, el líquido que corría por las venas de los dioses."}
     - {iconos: [herb, sun], texto: "Durante la sequía, las plantas sueltan aceites que se quedan en el suelo. La lluvia los libera en el aire."}
@@ -242,7 +242,7 @@
   etiquetas: [antártida, desierto, geografía, sáhara]
   fuente: "Geografía: la Antártida (unos 14 millones de km²) es un desierto polar"
   escenas:
-    - {iconos: [desert, cross-mark], grande: "No es el Sáhara", texto: "El desierto más grande del mundo no tiene dunas, ni camellos, ni calor."}
+    - {iconos: [desert, cross-mark], grande: "No es el Sáhara", texto: "Olvida el Sáhara. El desierto más grande del mundo está cubierto de hielo."}
     - {iconos: [penguin, snowflake, snowflake], grande: "Antártida", texto: "Es la Antártida. Porque un desierto no se define por el calor, sino por lo poco que llueve o nieva."}
     - {iconos: [droplet, ice], grande: "< 50 mm al año", texto: "En su interior cae tan poca nieve que equivale a menos de cinco centímetros de agua al año."}
     - {iconos: [world-map, penguin], grande: "14 millones km²", texto: "Mide unos catorce millones de kilómetros cuadrados. El Sáhara se queda en unos nueve."}
@@ -254,7 +254,7 @@
   etiquetas: [historia, oxford, aztecas, méxico]
   fuente: "Universidad de Oxford: enseñanza desde 1096; fundación de Tenochtitlan, 1325"
   escenas:
-    - {iconos: [graduation-cap, eagle, cactus], texto: "Cuando los aztecas fundaron su capital, la Universidad de Oxford ya llevaba más de dos siglos dando clase."}
+    - {iconos: [graduation-cap, eagle, cactus], texto: "Esta universidad es más antigua que la capital de los aztecas. Y todavía puedes estudiar en ella."}
     - {iconos: [books, castle], grande: "1096", texto: "En Oxford hay constancia de enseñanza desde el año mil noventa y seis."}
     - {iconos: [cactus, eagle, snake], grande: "1325", texto: "Tenochtitlan, la gran ciudad azteca, se fundó según la tradición en mil trescientos veinticinco."}
     - {iconos: [cityscape, canoe], texto: "Llegó a ser una de las ciudades más grandes del mundo, construida sobre un lago y llena de canales."}
