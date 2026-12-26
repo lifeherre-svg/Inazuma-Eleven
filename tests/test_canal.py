@@ -97,6 +97,14 @@ def test_sin_claves_no_hace_nada(registro, monkeypatch):
         cli.publicar(None)
 
 
+def test_hashtags():
+    g = {"titulo": "Título", "etiquetas": ["ballena azul", "océano", "España", "curiosidades"]}
+    assert youtube.hashtags(g) == ["#ballenaazul", "#curiosidades", "#oceano", "#españa",
+                                   "#sabiasque", "#datoscuriosos", "#shorts"]
+    assert youtube.titulo(g) == "Título #ballenaazul #curiosidades"
+    assert youtube.titulo({**g, "titulo": "x" * 90}) == "x" * 90
+
+
 def test_la_ficha_cumple_los_limites_de_youtube():
     for g in guiones.cargar():
         s = youtube.ficha(g)["snippet"]

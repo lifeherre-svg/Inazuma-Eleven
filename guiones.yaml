@@ -2,7 +2,7 @@
 #
 #   id         nombre corto y único; no lo cambies después de publicarlo
 #   titulo     título en YouTube (máximo 100 caracteres)
-#   etiquetas  palabras clave para YouTube
+#   etiquetas  palabras clave; las 4 primeras se usan como hashtags, y la primera va en el título
 #   fuente     de dónde sale el dato; aparece en la descripción del vídeo
 #   escenas    lo que dice la voz y lo que se ve
 #     iconos   el primero sale grande y los demás alrededor (nombres: python -m canal iconos <palabra>)
